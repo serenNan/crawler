@@ -1,0 +1,29 @@
+# IDE和编辑器
+.history
+.vscode
+.idea
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env
+*.egg-info/
+dist/
+build/
+
+# 项目特定
+pesticide_crawler/data/
+pesticide_crawler/logs/
+*.xlsx
+*.csv
+temp_captcha.png
+
+# 构建和缓存
+.cache
+screenshots/
+*.log
